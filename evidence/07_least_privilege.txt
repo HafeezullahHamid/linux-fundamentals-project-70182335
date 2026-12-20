@@ -1,0 +1,13 @@
+total 12
+-rwxr-x--- 1 ubuntu ubuntu  675 Dec 20 09:48 backup.sh
+-rwxr-x--- 1 ubuntu ubuntu 1158 Dec 20 09:48 deploy.sh
+-rwxr-x--- 1 ubuntu ubuntu  652 Dec 20 09:48 healthcheck.sh
+*.pem
+*.env
+.env
+*.log
+.git
+**/*.pem
+**/.env
+**/*.log
+evidence
